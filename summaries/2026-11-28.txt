@@ -1,0 +1,50 @@
+$SPY daily news summary — 2026-11-28 (UTC)
+Generated: 2026-11-28 19:53:16Z
+
+== Rates Credit ==
+- [CNBC - Top News] 2026-11-28 14:34Z — He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn
+  https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-11-28 18:03Z — A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?
+  https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-11-28 14:00Z — AI data center boom strains construction labor across the U.S.
+  https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html
+- [CNBC - Top News] 2026-11-28 13:46Z — Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims
+  https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html
+- [MarketWatch - Top Stories] 2026-11-28 12:30Z — These tech stocks may let you play defense without giving up on AI
+  https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-11-28 06:00Z — Africa’s richest man is taking his mega-refinery public in a blockbuster IPO
+  https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html
+
+== Commodities ==
+- [CNBC - Top News] 2026-11-28 14:34Z — The Iran war could shatter rising expectations of surplus oil supply in coming months
+  https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html
+
+== Volatility ==
+- [MarketWatch - Top Stories] 2026-11-28 15:00Z — I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?
+  https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 13:00Z — Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?
+  https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-11-28 18:15Z — My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?
+  https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 16:00Z — We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance
+  https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 15:30Z — I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?
+  https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 14:27Z — What’s the most tax-efficient way to donate to charity?
+  https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 14:01Z — My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?
+  https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-11-28 13:30Z — I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?
+  https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-11-28 13:00Z — The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment
+  https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html
+- [CNBC - Top News] 2026-11-28 06:00Z — Saudi Arabia shifts Vision 2030 spending amid economic and security pressure
+  https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
