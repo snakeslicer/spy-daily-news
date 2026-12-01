@@ -1,0 +1,10 @@
+$SPY daily news summary — 2026-12-01 (UTC)
+Generated: 2026-12-01 01:45:02Z
+
+== Geopolitics ==
+- [CNBC - Top News] 2026-12-01 01:12Z — China tightens grip on outbound investment as firms grow more cautious of going abroad
+  https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
