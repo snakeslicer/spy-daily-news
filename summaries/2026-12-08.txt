@@ -1,21 +1,95 @@
 $SPY daily news summary — 2026-12-08 (UTC)
-Generated: 2026-12-08 01:47:13Z
+Generated: 2026-12-08 23:27:22Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-08 23:16Z — Congress scrambles to avoid government shutdown looming days away
+  https://www.cnbc.com/2026/12/08/government-shutdown-congress.html
+- [MarketWatch - Top Stories] 2026-12-08 22:06Z — Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.
+  https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-08 21:56Z — Has inflation peaked? This bond giant says yes.
+  https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 17:13Z — Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation
+  https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
+- [CNBC - Top News] 2026-12-08 16:27Z — ‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike
+  https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html
+- [CNBC - Top News] 2026-12-08 16:05Z — Peterson: Why this could be the last boring Fed meeting
+  https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html
+- [CNBC - Top News] 2026-12-08 14:32Z — Fed survey: After a December hike, inflation worries point to another one by spring
+  https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html
+
+== Rates Credit ==
+- [CNBC - Top News] 2026-12-08 22:56Z — Nvidia's credit rating could be next casualty of Jensen Huang scandal
+  https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
+- [CNBC - Top News] 2026-12-08 21:49Z — Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns
+  https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html
+- [MarketWatch - Top Stories] 2026-12-08 21:30Z — I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?
+  https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories
 
 == Equities ==
-- [MarketWatch - Top Stories] 2026-12-08 00:27Z — How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours
-  https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 23:24Z — Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push
+  https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+- [MarketWatch - Top Stories] 2026-12-08 22:26Z — Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says
+  https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-08 22:16Z — Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter
+  https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 20:26Z — Why we're raising our J&J price target — plus, Boeing's latest deliveries
+  https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html
+- [CNBC - Top News] 2026-12-08 19:52Z — White House communications director Steven Cheung to step down
+  https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html
+- [CNBC - Top News] 2026-12-08 19:52Z — Anthropic restricts Claude AI models from being used to break cryptography
+  https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html
+- [CNBC - Top News] 2026-12-08 16:48Z — Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk
+  https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html
+- [CNBC - Top News] 2026-12-08 15:48Z — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video
+  https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html
 
 == Commodities ==
-- [CNBC - Top News] 2026-12-08 00:00Z — Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript
-  https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html
+- [CNBC - Top News] 2026-12-08 13:35Z — Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil
+  https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html
+
+== Geopolitics ==
+- [CNBC - Top News] 2026-12-08 22:38Z — Chinese CEO charged with conspiracy to divert Nvidia tech to China
+  https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+- [MarketWatch - Top Stories] 2026-12-08 22:20Z — DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.
+  https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 16:58Z — Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure
+  https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html
+- [CNBC - Top News] 2026-12-08 15:27Z — Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall
+  https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html
+- [CNBC - Top News] 2026-12-08 13:12Z — Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down
+  https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html
 
 == Other ==
-- [CNBC - Top News] 2026-12-08 01:12Z — Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington
-  https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html
-- [MarketWatch - Top Stories] 2026-12-08 00:38Z — How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst
-  https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories
-- [CNBC - Top News] 2026-12-08 00:07Z — Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats
+- [CNBC - Top News] 2026-12-08 23:19Z — Lululemon says it will exit footwear category, reports declining sales
+  https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
+- [MarketWatch - Top Stories] 2026-12-08 23:15Z — Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says
+  https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-08 22:24Z — A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.
+  https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-08 22:00Z — Lululemon has gotten off to a tough start this holiday season
+  https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-08 21:15Z — My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?
+  https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 20:09Z — Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats
   https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html
+- [CNBC - Top News] 2026-12-08 20:00Z — Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby
+  https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html
+- [CNBC - Top News] 2026-12-08 19:59Z — 401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers
+  https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html
+- [CNBC - Top News] 2026-12-08 19:50Z — NYC pied-à-terre tax: The biggest bills and taxpayers
+  https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html
+- [CNBC - Top News] 2026-12-08 19:33Z — Amazon testing four-legged delivery robots in Austin
+  https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html
+- [CNBC - Top News] 2026-12-08 15:16Z — Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang
+  https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html
+- [CNBC - Top News] 2026-12-08 15:15Z — How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP
+  https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html
+- [CNBC - Top News] 2026-12-08 14:00Z — KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts
+  https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html
+- [CNBC - Top News] 2026-12-08 13:51Z — Congress eyes first farm bill passage since 2018
+  https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html
+- [CNBC - Top News] 2026-12-08 13:00Z — Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'
+  https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html
 
 == Feed fetch failures ==
 - Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
