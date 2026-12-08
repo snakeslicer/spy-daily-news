@@ -1,0 +1,22 @@
+$SPY daily news summary — 2026-12-08 (UTC)
+Generated: 2026-12-08 01:47:13Z
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-08 00:27Z — How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours
+  https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories
+
+== Commodities ==
+- [CNBC - Top News] 2026-12-08 00:00Z — Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript
+  https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html
+
+== Other ==
+- [CNBC - Top News] 2026-12-08 01:12Z — Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington
+  https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html
+- [MarketWatch - Top Stories] 2026-12-08 00:38Z — How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst
+  https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-08 00:07Z — Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats
+  https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
