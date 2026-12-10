@@ -1,0 +1,30 @@
+$SPY daily news summary — 2026-12-10 (UTC)
+Generated: 2026-12-10 02:50:11Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-10 00:08Z — Senate stumbles on funding proposal, as shutdown looms
+  https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html
+
+== Rates Credit ==
+- [MarketWatch - Top Stories] 2026-12-10 02:00Z — I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?
+  https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories
+
+== Geopolitics ==
+- [CNBC - Top News] 2026-12-10 00:25Z — Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India
+  https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html
+
+== Volatility ==
+- [MarketWatch - Top Stories] 2026-12-10 01:05Z — Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q
+  https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-12-10 01:45Z — I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?
+  https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-10 01:04Z — Broadcom’s stock rises as the chip maker expects revenue to double
+  https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-10 01:03Z — Adobe’s stock falls as weak outlook adds to the software sector’s gloom
+  https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
