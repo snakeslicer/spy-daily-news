@@ -1,0 +1,28 @@
+$SPY daily news summary — 2026-12-11 (UTC)
+Generated: 2026-12-11 05:43:51Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-11 04:27Z — U.S. House advances resolution to halt Iran war as government shutdown looms
+  https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html
+
+== Equities ==
+- [CNBC - Top News] 2026-12-11 01:35Z — Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap
+  https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html
+- [CNBC - Top News] 2026-12-11 01:16Z — Costco keeps its comeback alive, and we’re raising our price target after a solid quarter
+  https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html
+- [CNBC - Top News] 2026-12-11 00:56Z — Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs
+  https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html
+
+== Commodities ==
+- [CNBC - Top News] 2026-12-11 04:27Z — Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation
+  https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
+
+== Other ==
+- [CNBC - Top News] 2026-12-11 00:22Z — White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing
+  https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
+- [MarketWatch - Top Stories] 2026-12-11 00:16Z — GameStop’s stock drops 13% after the company proposes more than doubling its share count
+  https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
