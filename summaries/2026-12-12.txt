@@ -1,0 +1,24 @@
+$SPY daily news summary — 2026-12-12 (UTC)
+Generated: 2026-12-12 05:43:08Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-12 02:05Z — Senate passes funding bill, averting government shutdown with hours to spare
+  https://www.cnbc.com/2026/12/11/government-shutdown-senate.html
+
+== Volatility ==
+- [CNBC - Top News] 2026-12-12 00:45Z — Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada
+  https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-12-12 02:30Z — My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.
+  https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-12 02:01Z — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?
+  https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-12 01:31Z — My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.
+  https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-12 01:02Z — Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff
+  https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
