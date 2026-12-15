@@ -1,0 +1,46 @@
+$SPY daily news summary — 2026-12-15 (UTC)
+Generated: 2026-12-15 09:57:42Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-15 07:26Z — Treasury yields steady as traders brace for wholesale inflation data
+  https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-15 09:34Z — Why Oracle’s earnings beat could bring good news for the AI trade
+  https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-15 09:10Z — Nvidia shares erase all gains since Jensen Huang returned as CEO
+  https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
+- [CNBC - Top News] 2026-12-15 03:17Z — Read the email threatening to end the Lakers' TV deal
+  https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html
+- [CNBC - Top News] 2026-12-15 00:30Z — Cloudflare CEO: AI will make the internet safer, but expect some disruption first
+  https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html
+
+== FX ==
+- [MarketWatch - Top Stories] 2026-12-15 08:51Z — A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against
+  https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories
+
+== Geopolitics ==
+- [CNBC - Top News] 2026-12-15 08:58Z — G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further
+  https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html
+- [CNBC - Top News] 2026-12-15 04:43Z — CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem
+  https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html
+- [CNBC - Top News] 2026-12-15 03:30Z — China's economy shows continued weakness in November as key economic indicators disappoint
+  https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html
+
+== Volatility ==
+- [CNBC - Top News] 2026-12-15 09:50Z — Western leaders confront Putin over Ukraine war at Trump’s G20 summit
+  https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html
+
+== Other ==
+- [CNBC - Top News] 2026-12-15 08:33Z — Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways
+  https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html
+- [MarketWatch - Top Stories] 2026-12-15 02:15Z — My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?
+  https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-15 01:15Z — ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?
+  https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-15 01:00Z — Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part
+  https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
