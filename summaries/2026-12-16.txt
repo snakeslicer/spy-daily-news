@@ -1,0 +1,34 @@
+$SPY daily news summary — 2026-12-16 (UTC)
+Generated: 2026-12-16 05:50:33Z
+
+== Equities ==
+- [CNBC - Top News] 2026-12-16 04:13Z — Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
+  https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html
+- [CNBC - Top News] 2026-12-16 02:54Z — Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
+  https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html
+
+== Volatility ==
+- [CNBC - Top News] 2026-12-16 05:00Z — Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war
+  https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html
+
+== Other ==
+- [CNBC - Top News] 2026-12-16 03:40Z — SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF
+  https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html
+- [MarketWatch - Top Stories] 2026-12-16 02:30Z — My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?
+  https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-16 02:15Z — ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?
+  https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-16 02:00Z — Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will
+  https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-16 01:35Z — Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’
+  https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-16 01:30Z — Japan exports growth in November sharply misses estimates, imports overshoot expectations
+  https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html
+- [CNBC - Top News] 2026-12-16 01:16Z — Border Patrol agent charged with murder of Alex Pretti in Minneapolis
+  https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html
+- [MarketWatch - Top Stories] 2026-12-16 00:15Z — ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?
+  https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
