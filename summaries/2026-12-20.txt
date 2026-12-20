@@ -1,0 +1,44 @@
+$SPY daily news summary — 2026-12-20 (UTC)
+Generated: 2026-12-20 17:08:06Z
+
+== Macro Fed ==
+- [CNBC - Top News] 2026-12-20 14:30Z — Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it
+  https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html
+- [CNBC - Top News] 2026-12-20 13:04Z — I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect
+  https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html
+- [CNBC - Top News] 2026-12-20 12:45Z — Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027
+  https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-20 17:05Z — ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
+  https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-20 14:59Z — Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?
+  https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-20 13:08Z — Airlines bet on the rich like never before to fuel profits for years to come
+  https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html
+- [CNBC - Top News] 2026-12-20 13:00Z — Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say
+  https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html
+- [MarketWatch - Top Stories] 2026-12-20 13:00Z — Stocks just surged out of correction territory — why that’s actually bad news for the bulls
+  https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories
+
+== Commodities ==
+- [CNBC - Top News] 2026-12-20 13:26Z — Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
+  https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-12-20 16:45Z — My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?
+  https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-20 15:01Z — How Micron morphed into one of America’s biggest moneymakers — in three charts
+  https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-20 14:00Z — Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert
+  https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html
+- [MarketWatch - Top Stories] 2026-12-20 14:00Z — I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?
+  https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-20 13:00Z — Running shoes are booming. Wall Street isn't sold
+  https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html
+- [CNBC - Top News] 2026-12-20 12:30Z — New Berkshire buys push its Delta stake above 10%
+  https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
