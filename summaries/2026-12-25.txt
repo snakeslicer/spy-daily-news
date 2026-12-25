@@ -1,0 +1,28 @@
+$SPY daily news summary — 2026-12-25 (UTC)
+Generated: 2026-12-25 18:38:01Z
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-25 18:33Z — Is it fair to ask a family member for a loan right before Christmas?
+  https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-25 12:00Z — AI is accelerating cyberattacks. The playbook looks familiar
+  https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
+- [CNBC - Top News] 2026-12-25 00:22Z — UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
+  https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
+
+== Commodities ==
+- [CNBC - Top News] 2026-12-25 02:26Z — Copper faces a $332 billion mining investment gap even as prices slide
+  https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-12-25 13:30Z — ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
+  https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-25 12:30Z — I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?
+  https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-25 11:30Z — The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart
+  https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-25 10:05Z — Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate
+  https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
