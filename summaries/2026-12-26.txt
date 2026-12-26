@@ -1,0 +1,30 @@
+$SPY daily news summary — 2026-12-26 (UTC)
+Generated: 2026-12-26 17:36:17Z
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-26 17:10Z — 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love
+  https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-26 13:52Z — Buffett's children remain in control at Berkshire... for now
+  https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html
+- [MarketWatch - Top Stories] 2026-12-26 13:01Z — The S&P 500’s earnings growth runs through Nvidia and Micron — for now
+  https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-26 06:00Z — An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027
+  https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html
+
+== Other ==
+- [CNBC - Top News] 2026-12-26 17:15Z — U.S. Navy warship spotted off Cuba as fears of a strike grow
+  https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html
+- [MarketWatch - Top Stories] 2026-12-26 15:42Z — This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31
+  https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-26 15:10Z — ‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year
+  https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-26 14:06Z — Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?
+  https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html
+- [MarketWatch - Top Stories] 2026-12-26 14:04Z — I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?
+  https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-26 12:35Z — These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries
+  https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
