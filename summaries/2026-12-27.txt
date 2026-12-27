@@ -1,0 +1,44 @@
+$SPY daily news summary — 2026-12-27 (UTC)
+Generated: 2026-12-27 17:57:44Z
+
+== Equities ==
+- [MarketWatch - Top Stories] 2026-12-27 15:30Z — ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
+  https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 15:25Z — Why history gives the stock market a 74.1% chance of rising again in 2027
+  https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories
+
+== Commodities ==
+- [CNBC - Top News] 2026-12-27 13:42Z — Iran's nuclear activities are 'stronger than before,' atomic energy chief says
+  https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html
+
+== Geopolitics ==
+- [CNBC - Top News] 2026-12-27 06:00Z — China's lookalike cars are forcing Western automakers into a fight on two fronts
+  https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html
+
+== Volatility ==
+- [MarketWatch - Top Stories] 2026-12-27 14:15Z — I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?
+  https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories
+
+== Other ==
+- [MarketWatch - Top Stories] 2026-12-27 17:00Z — The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart
+  https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 16:45Z — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?
+  https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 16:25Z — ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?
+  https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories
+- [CNBC - Top News] 2026-12-27 14:17Z — Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio
+  https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html
+- [CNBC - Top News] 2026-12-27 14:15Z — I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age
+  https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html
+- [MarketWatch - Top Stories] 2026-12-27 14:00Z — Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?
+  https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 13:15Z — Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.
+  https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 13:15Z — My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?
+  https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2026-12-27 06:27Z — ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
+  https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
