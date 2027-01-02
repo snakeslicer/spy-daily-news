@@ -1,0 +1,52 @@
+$SPY daily news summary — 2027-01-02 (UTC)
+Generated: 2027-01-02 18:10:02Z
+
+== Equities ==
+- [CNBC - Top News] 2027-01-02 17:28Z — Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul
+  https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html
+- [CNBC - Top News] 2027-01-02 16:18Z — Berkshire beats S&P 500 in 2026 by biggest margin in four years
+  https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html
+- [CNBC - Top News] 2027-01-02 15:00Z — Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist
+  https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html
+- [CNBC - Top News] 2027-01-02 05:01Z — Domain experts: How industry experience can help you land your dream AI job
+  https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html
+
+== Commodities ==
+- [MarketWatch - Top Stories] 2027-01-02 16:38Z — Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals
+  https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories
+
+== Geopolitics ==
+- [CNBC - Top News] 2027-01-02 16:47Z — Iran war will continue until U.S. has ‘total victory,’ Trump says
+  https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html
+- [CNBC - Top News] 2027-01-02 15:22Z — Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes
+  https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html
+
+== Volatility ==
+- [MarketWatch - Top Stories] 2027-01-02 17:20Z — The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year
+  https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories
+
+== Other ==
+- [MarketWatch - Top Stories] 2027-01-02 18:02Z — Want to work less but not ready to retire? Here’s how to make the shift.
+  https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 17:30Z — The year’s most popular Moneyist letter came from a Walmart worker in his 70s
+  https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 17:15Z — ‘Should I retire to become a babysitting grandma?’ was our most popular retirement question of 2026
+  https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories
+- [CNBC - Top News] 2027-01-02 17:00Z — I hosted more than 30 times during my first full year as a homeowner—what it taught me about the connections people crave
+  https://www.cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html
+- [MarketWatch - Top Stories] 2027-01-02 17:00Z — My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?
+  https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 17:00Z — ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?
+  https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 16:46Z — Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?
+  https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 16:30Z — My husband has two kids. Should they get a share of his $650,000 401(k)?
+  https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories
+- [MarketWatch - Top Stories] 2027-01-02 16:16Z — ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement
+  https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories
+- [CNBC - Top News] 2027-01-02 14:44Z — Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026
+  https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html
+
+== Feed fetch failures ==
+- Yahoo Finance - Top Stories: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories
+- IMF - News: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS
